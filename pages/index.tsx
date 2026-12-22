@@ -459,6 +459,24 @@ export default function Home() {
 			<Section title="Side Projects / Open Source">
 				<Timeline>
 					<TimelineItem
+						href="/apps/event-alarm"
+						logo="/apps/event-alarm/icon.png"
+						title="Event Alarm"
+						subtitle="2026"
+					>
+						An iPhone app that rings a real alarm when it is time to leave for a
+						calendar event. Coming soon to the App Store.
+					</TimelineItem>
+					<TimelineItem
+						href="/apps/curzi"
+						logo="/apps/curzi/icon.png"
+						title="Curzi"
+						subtitle="2026"
+					>
+						A currency converter for iPhone and iPad, with growth, withdrawal and
+						mortgage calculators
+					</TimelineItem>
+					<TimelineItem
 						href="https://github.com/founderpathcom/kysely-clickhouse"
 						logo={github}
 						title="Kysely ClickHouse Dialect"

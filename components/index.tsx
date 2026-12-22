@@ -61,6 +61,9 @@ export function TimelineItem({
   last = false,
   dead = false,
 }) {
+  // A page of this site opens in the same tab.
+  const target = href && href.startsWith("/") ? undefined : "_blank";
+
   return (
     <li className={clsx({ "opacity-30": dead })}>
       <div className="relative pb-8">
@@ -72,7 +75,7 @@ export function TimelineItem({
         )}
         <div className="relative flex items-start space-x-3">
           {href && (
-            <a href={href} className="relative" target="_blank">
+            <a href={href} className="relative" target={target}>
               <Logo logo={logo} title={title} />
             </a>
           )}
@@ -86,7 +89,7 @@ export function TimelineItem({
                   <a
                     href={href}
                     className="font-medium text-gray-900"
-                    target="_blank"
+                    target={target}
                   >
                     {title} <Anchor />
                   </a>
