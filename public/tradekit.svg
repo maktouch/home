@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 312" width="312" height="312">
+  <title>TradeKit</title>
+  <style>
+    .plate { fill: #ff5aa8 } .block { fill: #1d1b16 } .tk { fill: #efe9da }
+    @media (prefers-color-scheme: dark) { .plate { fill: #ff4fb0 } .block { fill: #d8d3c6 } .tk { fill: #0c0c0b } }
+  </style>
+  <rect x="32" y="32" width="280" height="280" class="plate"/>
+  <rect x="0" y="0" width="280" height="280" class="block"/>
+  <g class="tk">
+    <path transform="translate(57.063 189.156) scale(0.1248 -0.1248)" d="M116 750H731L692 566H515L395 0H133L253 566H77Z"/>
+    <path transform="translate(132.816 189.156) scale(0.1248 -0.1248)" d="M421 0 302 316 235 0H-26L133 750H394L327 435L571 750H848L555 385L712 0Z"/>
+  </g>
+</svg>
